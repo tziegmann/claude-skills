@@ -62,10 +62,23 @@ To add a new skill, put the folder here and add a row to the table above.
 
 ## Building a release
 
-Build the zip with `git archive`, from a commit:
+Validate first. The upload rejects a bad skill with a short message and no line
+number, so it is cheaper to catch it here:
 
 ```bash
 SKILL=registrar-migration
+python3 scripts/validate-skill.py "$SKILL"
+```
+
+It checks the rules the upload actually enforces: one `SKILL.md` at the top of the folder,
+a name under 64 characters that matches the folder, and a description under 1024
+characters with **no angle brackets**. That last one is the easy mistake — a placeholder
+such as `move domains to <registrar>` reads as an XML tag and the upload refuses it. This
+happened to v1.0.0.
+
+Then build the zip with `git archive`, from a commit:
+
+```bash
 git archive --format=zip HEAD "$SKILL" -o "$SKILL.zip"
 ```
 

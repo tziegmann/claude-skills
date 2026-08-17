@@ -1,6 +1,6 @@
 ---
 name: registrar-migration
-description: Use when migrating domains between registrars (Namecheap, Porkbun, GoDaddy, Cloudflare Registrar, etc.), moving DNS hosting to Cloudflare, or both together. Covers the safe ordering of nameserver cutover vs registrar transfer, exhaustive record discovery before and after, and the traps that cause silent mail outages — including Microsoft 365, Google Workspace, DKIM, SPF, DMARC, MTA-STS, DNSSEC and CAA. Triggers on "transfer my domain", "move domains to <registrar>", "migrate DNS to Cloudflare", "change nameservers", "leave <registrar>", "will this break my email".
+description: Use when migrating domains between registrars (Namecheap, Porkbun, GoDaddy, Cloudflare Registrar, etc.), moving DNS hosting to Cloudflare, or both together. Covers the safe ordering of nameserver cutover vs registrar transfer, exhaustive record discovery before and after, and the traps that cause silent mail outages — including Microsoft 365, Google Workspace, DKIM, SPF, DMARC, MTA-STS, DNSSEC and CAA. Triggers on "transfer my domain", "move domains to another registrar", "migrate DNS to Cloudflare", "change nameservers", "leave my current registrar", "will this break my email".
 ---
 
 # Registrar + DNS migration
