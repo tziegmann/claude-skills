@@ -1,0 +1,6 @@
+# macOS Finder metadata, at any depth.
+.DS_Store
+
+# Editor scratch files.
+*.swp
+*~
